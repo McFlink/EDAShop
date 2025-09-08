@@ -1,0 +1,6 @@
+@EDAShop_HostAddress = http://localhost:5001
+
+GET {{EDAShop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

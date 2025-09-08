@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDAShop.Api", "src\EDAShop.Api\EDAShop.Api.csproj", "{EBFC463C-06D6-D1AF-06C2-91CBB9668723}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDAShop.Application", "src\EDAShop.Application\EDAShop.Application.csproj", "{DE5C002A-7060-C65D-A697-45A47CE1609E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDAShop.Domain", "src\EDAShop.Domain\EDAShop.Domain.csproj", "{30D9BFEB-1776-1CDD-16F5-5125B78C1445}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDAShop.Infrastructure", "src\EDAShop.Infrastructure\EDAShop.Infrastructure.csproj", "{5D7029B2-AB80-B5CA-20DF-D47D3D099382}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EDAShop.Worker", "src\EDAShop.Worker\EDAShop.Worker.csproj", "{7827C41E-81B2-B7A4-7633-471C24EA0693}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBFC463C-06D6-D1AF-06C2-91CBB9668723}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBFC463C-06D6-D1AF-06C2-91CBB9668723}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBFC463C-06D6-D1AF-06C2-91CBB9668723}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBFC463C-06D6-D1AF-06C2-91CBB9668723}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE5C002A-7060-C65D-A697-45A47CE1609E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE5C002A-7060-C65D-A697-45A47CE1609E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE5C002A-7060-C65D-A697-45A47CE1609E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE5C002A-7060-C65D-A697-45A47CE1609E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{30D9BFEB-1776-1CDD-16F5-5125B78C1445}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30D9BFEB-1776-1CDD-16F5-5125B78C1445}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30D9BFEB-1776-1CDD-16F5-5125B78C1445}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30D9BFEB-1776-1CDD-16F5-5125B78C1445}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D7029B2-AB80-B5CA-20DF-D47D3D099382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D7029B2-AB80-B5CA-20DF-D47D3D099382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D7029B2-AB80-B5CA-20DF-D47D3D099382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D7029B2-AB80-B5CA-20DF-D47D3D099382}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7827C41E-81B2-B7A4-7633-471C24EA0693}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7827C41E-81B2-B7A4-7633-471C24EA0693}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7827C41E-81B2-B7A4-7633-471C24EA0693}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7827C41E-81B2-B7A4-7633-471C24EA0693}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EBFC463C-06D6-D1AF-06C2-91CBB9668723} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{DE5C002A-7060-C65D-A697-45A47CE1609E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{30D9BFEB-1776-1CDD-16F5-5125B78C1445} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{5D7029B2-AB80-B5CA-20DF-D47D3D099382} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7827C41E-81B2-B7A4-7633-471C24EA0693} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FEFF145-9A02-40B9-B07D-BD25194AB748}
+	EndGlobalSection
+EndGlobal
